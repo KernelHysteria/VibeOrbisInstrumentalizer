@@ -1,5 +1,7 @@
 # OrbisInstrumentalizer
 
+This fork is an attempt to fix Whammy and Tilt. That's it. I'm not the original creator of the Repo! I just wanted to use the features but they were not implemented.
+
 A PlayStation 4 plugin to enable the use of cross-platform instruments on Guitar Hero Live and Rock Band 4.
 
 Please make sure the controllers are connected *before* starting the game, to avoid any potential issues.
