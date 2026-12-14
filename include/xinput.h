@@ -31,6 +31,15 @@
 #define XINPUT_SUBTYPE_GUITAR_BASS      0x0B
 #define XINPUT_SUBTYPE_ARCADE_PAD       0x13
 
+// XInput axes are signed 16-bit (-32768..32767), but the PS3/PS4 style reports
+// we translate into use unsigned 8-bit axes (0x00..0xFF). Simply dividing/casting
+// the signed value wraps around at zero (e.g. -32768 -> 0x80, -1 -> 0xFF, 0 -> 0x00),
+// so shift the range to unsigned first, then keep the top 8 bits.
+// -32768 -> 0x00, 0 -> 0x80, 32767 -> 0xFF
+static inline uint8_t xinput_axis_to_u8(int16_t value) {
+    return (uint8_t)(((int32_t)value + 32768) >> 8);
+}
+
 // reports from the controller all start with this header
 typedef struct _xinput_report {
     uint8_t message_type;

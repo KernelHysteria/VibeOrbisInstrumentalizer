@@ -48,7 +48,6 @@ If you run into any issues, [report them on the issue tracker](https://github.co
 
 In no particular order,
 
-* [ALL] Fix whammy and tilt reporting on 360 guitars.
 * [GHL] Device hotplugging support.
 * [GHL] Xbox One guitar dongle support.
 * [RB4] 360 wireless adapter instrument detection.
@@ -58,6 +57,7 @@ In no particular order,
 * [RB4] Fix sceUsbd itself not being able to be hooked.
 * [RB4] (Maybe) Support multiple instruments with 360 wireless adapter.
 * [ALL] (LOL NO) Support iOS/Wiimote guitars, either via OS or USB bluetooth dongle.
+* If a new (compatible) plastic instrument game is ever made, support that as well.
 
 ## Building
 

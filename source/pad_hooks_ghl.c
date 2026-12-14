@@ -217,9 +217,9 @@ static void ParseXInputToPadStruct(xinput_report_controls *report, OrbisPadData 
     pad->buttons |= ((report->buttons1 & 0x40) != 0x00) ? ORBIS_PAD_BUTTON_L3 : 0; // GHTV button
 
     // whammy
-    pad->rightStick.y = (uint8_t)(report->right_stick_y / 0x100);
+    pad->rightStick.y = xinput_axis_to_u8(report->right_stick_y);
     // tilt
-    pad->rightStick.x = (uint8_t)(report->right_stick_x / 0x100);
+    pad->rightStick.x = xinput_axis_to_u8(report->right_stick_x);
 }
 
 static void ParseHIDToPadStruct(uint8_t *hid_report, OrbisPadData *pad) {
